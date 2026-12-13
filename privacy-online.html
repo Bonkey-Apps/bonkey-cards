@@ -1,0 +1,348 @@
+<!--
+  Privacy policy for Bonkey Cards Online (com.bonkeyapps.bonkeycards.online),
+  the internet-play build flavor of ADR 0022. Added by BC-405.
+
+  Every factual claim on this page is backed by an entry in
+  docs/release/google-play-online-declarations.md ("Facts the answers rest
+  on") in bonkey-cards-app. That sheet is the evidence file: change the two
+  together, and never let this page contradict the Play Console Data safety
+  answers it records. The offline app's policy is privacy.html and is a
+  separate document.
+
+  Source of truth for the published site: bonkey-cards-app's
+  docs/design/handoff/site/, which ci-pages-deploy.yml copies to the site
+  root on every export. Keep the two copies byte-identical.
+
+  Zero build step: hand-written semantic HTML, reusing the landing's own
+  styles.css and favicon.svg so it matches index.html's look. No CDN
+  dependencies beyond the Google Fonts already loaded by styles.css. All
+  links are relative for the /bonkey-cards/ Pages subpath.
+-->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy Policy — Bonkey Cards Online</title>
+    <meta
+      name="description"
+      content="Bonkey Cards Online privacy policy: no accounts, no analytics, no ad SDK, no trackers. Online games pass through a relay server that forwards game messages, stores none of them, and forgets each room after a period of inactivity."
+    />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+    <style>
+      /* Page-specific layout for the privacy policy prose. Reuses the
+         color/spacing custom properties defined in styles.css so this page
+         stays visually consistent with the rest of the landing without
+         needing changes to the shared stylesheet. */
+      .policy {
+        padding: 48px 0 72px;
+      }
+
+      .policy-header h1 {
+        font-size: 34px;
+        margin-bottom: 4px;
+      }
+
+      .policy-updated {
+        font-size: 14px;
+        color: var(--text-secondary);
+        margin-bottom: 32px;
+      }
+
+      .policy-lede {
+        font-size: 17px;
+        max-width: 58em;
+      }
+
+      .prose {
+        max-width: 68em;
+      }
+
+      .prose h2 {
+        font-size: 20px;
+        margin-top: 40px;
+      }
+
+      .prose p {
+        font-size: 15px;
+      }
+
+      .prose ul {
+        margin: 0 0 1em;
+        padding-left: 1.25em;
+      }
+
+      .prose li {
+        color: var(--text-secondary);
+        font-size: 15px;
+        margin-bottom: 0.4em;
+      }
+
+      .prose strong {
+        color: var(--text);
+      }
+
+      .prose a {
+        color: var(--primary);
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap header-row">
+        <a class="logo" href="./">
+          <img
+            class="logo-mark"
+            src="./assets/bonkey_icon.webp"
+            width="36"
+            height="36"
+            alt=""
+            aria-hidden="true"
+          />
+          <span class="logo-text">Bonkey<span class="logo-accent">Cards</span></span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href="./#games">Games</a>
+          <a href="./#whats-coming">What's coming</a>
+          <a href="./#get-the-app">Get the app</a>
+          <a class="nav-cta" href="./app/">Play in browser</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="policy">
+        <div class="wrap">
+          <header class="policy-header">
+            <h1>Privacy Policy — Bonkey Cards Online</h1>
+            <p class="policy-updated">Last updated December 12, 2026</p>
+          </header>
+
+          <div class="prose">
+            <p class="policy-lede">
+              Bonkey Cards Online is the version of Bonkey Cards that adds internet play with
+              friends. It has no user accounts, no analytics, no advertising SDK, and no
+              third-party trackers. Solo games and Bluetooth games work exactly as in Bonkey Cards
+              and stay on your devices. When you play online, your game connection passes through
+              a small relay server that we run. This page explains what passes through it, what it
+              keeps, and for how long. In short: it forwards game messages between the players in
+              your room, it does not store them, and it forgets the room after a period of
+              inactivity.
+            </p>
+            <p>
+              This policy covers the Bonkey Cards Online app. The offline Bonkey Cards app has its
+              own policy at <a href="./privacy.html">privacy.html</a>.
+            </p>
+
+            <h2>Who we are</h2>
+            <p>
+              Bonkey Cards Online is made by Bonkey Apps. If you have any questions about this
+              policy or about the app, contact us at
+              <a href="mailto:bonkey.apps@gmail.com">bonkey.apps@gmail.com</a>.
+            </p>
+
+            <h2>What Bonkey Cards Online does not do</h2>
+            <ul>
+              <li>Require or offer account creation, sign-in, or sign-up of any kind.</li>
+              <li>Ask for your real name, email address, phone number, birthdate, or age.</li>
+              <li>Include any analytics, crash-reporting, or advertising SDK.</li>
+              <li>
+                Use cookies, advertising identifiers, device fingerprinting, or any other cross-app
+                or cross-site tracking technology.
+              </li>
+              <li>Use your location, or ask for location permission.</li>
+              <li>Offer chat, voice, or matchmaking with strangers.</li>
+              <li>Sell, rent, or share your information with anyone for advertising.</li>
+            </ul>
+
+            <h2>Your player name and player ID</h2>
+            <p>
+              The first time you use the app, it creates a random player ID on your device. It is
+              not linked to your name, your Google account, or your device's hardware, and it is
+              kept on your device. You also have a display name. It starts as "Explorer", and you
+              can change it to anything that passes the app's word filter. We suggest you do not
+              use your real name.
+            </p>
+            <p>
+              When you join or host an online game, your player ID and display name are sent to
+              the other players in that room so they can see who is at the table. Bluetooth games
+              share them the same way, directly with the nearby devices you connect to.
+            </p>
+
+            <h2>Online play and our relay server</h2>
+            <p>
+              Online rooms are private. The host's device creates a room and gets an invite: a
+              room code plus a six-word join code. The host shares the invite with friends using
+              any app they choose, such as a text message. The join code never leaves the host's
+              device except through that share. It is never sent to our server; your devices use
+              it to check each other.
+            </p>
+            <p>
+              During the game, the host's device runs the game and the relay passes messages
+              between the host and the other players. The relay runs on Cloudflare's network
+              (Cloudflare Workers). It does not run the game, and it does not understand the
+              rules. Here is what passes through it:
+            </p>
+            <ul>
+              <li>
+                <strong>Your player ID, display name, and game moves</strong> (for example, which
+                card was played). These are sent over an encrypted connection (HTTPS / secure
+                WebSocket), so nobody between your device and the relay can read them. They are
+                not encrypted end to end, though: the relay server could technically read them. It
+                is built not to. It forwards each message as it arrives, never decodes it, and
+                never writes it to storage.
+              </li>
+              <li>
+                <strong>Private game information</strong>, such as the cards you pass to another
+                player in Hearts, the list of players and game settings sent when a game starts,
+                and the secret that lets you rejoin your seat after a dropped connection. These are
+                encrypted end to end between the devices involved, so the relay cannot read them.
+              </li>
+              <li>
+                <strong>Your hand of cards is never sent at all.</strong> Each device deals the
+                same shuffled deck itself, so no device ever needs to send its cards.
+              </li>
+            </ul>
+
+            <h2>What the relay stores, and for how long</h2>
+            <p>
+              For each room, the relay stores only what it needs to run the room: the room code, a
+              host password generated for that room, the maximum number of seats, timers, and a
+              count of how many players have joined. It stores nothing about you: no names, no
+              player IDs, no game moves, and no IP addresses.
+            </p>
+            <p>
+              A room stays open while people are playing. After a period with no activity, the
+              relay closes the room and deletes everything it stored about it. Messages passing
+              through the relay are never stored at all, so there is nothing to delete for them.
+            </p>
+
+            <h2>IP addresses and rate limits</h2>
+            <p>
+              Like any internet service, the relay receives your device's IP address when you
+              connect. Our relay uses it for one thing: to limit how often one address can create
+              rooms or try to join them, which protects rooms against people guessing codes. Today
+              the limits are 10 new rooms and 30 join attempts per minute per address. Those counts
+              are kept by Cloudflare's rate-limiting service. Our relay code does not save your IP
+              address, and never uses it to work out where you are.
+            </p>
+            <p>
+              Cloudflare is our service provider for running the relay. Because your connection
+              passes through Cloudflare's network, Cloudflare also processes your IP address and
+              basic connection information to deliver and protect that connection, under its own
+              privacy policy at
+              <a href="https://www.cloudflare.com/privacypolicy/"
+                >cloudflare.com/privacypolicy</a
+              >.
+            </p>
+
+            <h2>What stays on your device</h2>
+            <p>
+              Your player ID and display name, game settings, local preferences, and a record of
+              which purchases you have unlocked are stored on your device only. Uninstalling the
+              app removes this data. We have no access to it and never receive a copy of it.
+            </p>
+
+            <h2>Bluetooth multiplayer and solo play</h2>
+            <p>
+              Bonkey Cards Online keeps Bonkey Cards' Bluetooth play. Bluetooth games connect
+              devices in the same room directly, not through the internet and not through our
+              relay. Only the game moves and your player name and ID are exchanged, and only with
+              the devices you chose to connect to. The Bluetooth ("Nearby devices") permission is
+              used only to find and connect to those devices, never to determine your location.
+              Solo games against the built-in computer opponent run entirely on your device and
+              use no network connection.
+            </p>
+
+            <h2>Ads</h2>
+            <p>
+              Bonkey Cards Online does not show ads today, and it contains no advertising SDK. If
+              we add ads in a future update, they will follow rules we have set for this app: every
+              ad G-rated and suitable for children, no personalized or behavioral targeting, and no
+              ad-tech data collection about players. Some ads may promote our own games and
+              features. Before any ad appears, we will update this policy to say what is shown and
+              which company, if any, provides it.
+            </p>
+
+            <h2>Purchases</h2>
+            <p>
+              Most games are free to play. The app offers optional in-app purchases, such as
+              unlocking individual games or bundles, cosmetic items, a Bonkey Supporter unlock,
+              tips, and an option to remove ads (as a one-time purchase or a subscription). None of
+              them is required to use the app. Every purchase is handled by the app store you
+              downloaded from, which processes payment. Bonkey Apps never receives or stores your
+              payment details. The app keeps a record of what you have unlocked on your device.
+            </p>
+
+            <h2>Bug or feature reports</h2>
+            <p>
+              Settings &rarr; About includes an optional "Report a bug or idea" form. If you use
+              it, the app opens a pre-filled draft in your own email app, addressed to
+              <a href="mailto:bonkey.apps@gmail.com">bonkey.apps@gmail.com</a> (through a tagged
+              alias) and cc'd to
+              <a href="mailto:jira@bonkeyapps.atlassian.net">jira@bonkeyapps.atlassian.net</a>
+              so it is also tracked on our development board. The app itself never sends this
+              email: you review the draft, including the cc line, and decide
+              whether to send, edit, or cancel it. The draft contains what you typed and, if you
+              leave "Include debug info" on, the app version, a general device description, the
+              screen you were on, and a short log of recent app activity. It never includes your
+              hand or any other player's cards.
+            </p>
+
+            <h2>Children</h2>
+            <p>
+              Bonkey Cards Online does not ask for anyone's age, real name, or contact details,
+              and online rooms can only be joined with an invite from the host. The only
+              information another player sees is your display name and your moves in the game.
+              Parents who want a child to play only with people in the same room can use solo or
+              Bluetooth play, which never connects to our relay. If you believe a child has sent
+              us personal information, contact us and we will help.
+            </p>
+
+            <h2>Data sharing</h2>
+            <p>
+              We do not sell, rent, or share your information with third parties. The relay's
+              hosting provider, Cloudflare, processes connection data on our behalf as described
+              above. Your display name, player ID, and moves go to the other players in your game,
+              because that is how the game is played.
+            </p>
+
+            <h2>Changes to this policy</h2>
+            <p>
+              If this policy changes, the updated version will be posted at this same address with
+              a new "Last updated" date above.
+            </p>
+
+            <h2>Contact us</h2>
+            <p>
+              Questions about privacy or this app? Email
+              <a href="mailto:bonkey.apps@gmail.com">bonkey.apps@gmail.com</a>.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-row">
+        <span class="footer-brand">
+          <img
+            class="footer-mark"
+            src="./assets/bonkey_icon.webp"
+            width="28"
+            height="28"
+            alt=""
+            aria-hidden="true"
+          />
+          &copy; 2026 Bonkey Cards
+        </span>
+        <a href="./privacy.html">Privacy</a>
+        <a href="./privacy-online.html">Privacy (Online)</a>
+        <a href="./app/">Play in browser</a>
+      </div>
+    </footer>
+  </body>
+</html>
