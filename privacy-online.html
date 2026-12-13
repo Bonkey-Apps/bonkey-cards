@@ -224,9 +224,8 @@
             <p>
               Like any internet service, the relay receives your device's IP address when you
               connect. Our relay uses it for one thing: to limit how often one address can create
-              rooms or try to join them, which protects rooms against people guessing codes. Today
-              the limits are 10 new rooms and 30 join attempts per minute per address. Those counts
-              are kept by Cloudflare's rate-limiting service. Our relay code does not save your IP
+              rooms or try to join them each minute, which protects rooms against people guessing
+              codes. Those counts are kept by Cloudflare's rate-limiting service. Our relay code does not save your IP
               address, and never uses it to work out where you are.
             </p>
             <p>
@@ -241,9 +240,11 @@
 
             <h2>What stays on your device</h2>
             <p>
-              Your player ID and display name, game settings, local preferences, and a record of
-              which purchases you have unlocked are stored on your device only. Uninstalling the
-              app removes this data. We have no access to it and never receive a copy of it.
+              Your game settings, local preferences, and a record of which purchases you have
+              unlocked are stored on your device only. We have no access to them and never receive
+              a copy of them. Your player ID and display name are also stored on your device, and
+              are sent to other players only when you play with them, as described above.
+              Uninstalling the app removes all of this data.
             </p>
 
             <h2>Bluetooth multiplayer and solo play</h2>
@@ -269,10 +270,11 @@
 
             <h2>Purchases</h2>
             <p>
-              Most games are free to play. The app offers optional in-app purchases, such as
-              unlocking individual games or bundles, cosmetic items, a Bonkey Supporter unlock,
-              tips, and an option to remove ads (as a one-time purchase or a subscription). None of
-              them is required to use the app. Every purchase is handled by the app store you
+              Most games are free to play. The app offers optional in-app purchases that unlock
+              individual paid games or bundles of them. Later updates may add other optional
+              purchases, such as star packs, a Bonkey Supporter unlock, tips, or an option to
+              remove ads (as a one-time purchase or a subscription). None of them is required to
+              use the app. Every purchase is handled by the app store you
               downloaded from, which processes payment. Bonkey Apps never receives or stores your
               payment details. The app keeps a record of what you have unlocked on your device.
             </p>
