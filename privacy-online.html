@@ -26,7 +26,7 @@
     <title>Privacy Policy — Bonkey Cards Online</title>
     <meta
       name="description"
-      content="Bonkey Cards Online privacy policy: no accounts, no analytics, no ad SDK, no trackers. Online games pass through a relay server that forwards game messages, stores none of them, and forgets each room after a period of inactivity."
+      content="Bonkey Cards Online privacy policy: no accounts and no analytics of our own. On Android it shows G-rated, child-directed, non-personalized ads from Google AdMob, and Google's ad SDK collects some data to serve them. Online games pass through a relay server that forwards game messages, stores none of them, and forgets each room after a period of inactivity."
     />
     <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="./styles.css" />
@@ -118,14 +118,16 @@
         <div class="wrap">
           <header class="policy-header">
             <h1>Privacy Policy — Bonkey Cards Online</h1>
-            <p class="policy-updated">Last updated December 12, 2026</p>
+            <p class="policy-updated">Last updated December 13, 2026</p>
           </header>
 
           <div class="prose">
             <p class="policy-lede">
               Bonkey Cards Online is the version of Bonkey Cards that adds internet play with
-              friends. It has no user accounts, no analytics, no advertising SDK, and no
-              third-party trackers. Solo games and Bluetooth games work exactly as in Bonkey Cards
+              friends. It has no user accounts, and we run no analytics of our own. On Android it
+              shows G-rated, child-directed, non-personalized ads from Google AdMob on its online
+              menu screens. To serve those ads, Google's ad SDK collects some data from your device
+              and sends it to Google (see <a href="#ads">Ads</a>). Solo games and Bluetooth games work exactly as in Bonkey Cards
               and stay on your devices. When you play online, your game connection passes through
               a small relay server that we run. This page explains what passes through it, what it
               keeps, and for how long. In short: it forwards game messages between the players in
@@ -148,14 +150,29 @@
             <ul>
               <li>Require or offer account creation, sign-in, or sign-up of any kind.</li>
               <li>Ask for your real name, email address, phone number, birthdate, or age.</li>
-              <li>Include any analytics, crash-reporting, or advertising SDK.</li>
               <li>
-                Use cookies, advertising identifiers, device fingerprinting, or any other cross-app
-                or cross-site tracking technology.
+                Include an analytics or crash-reporting SDK of our own. (Google's ad SDK does
+                collect app interactions and diagnostics for its own purposes; see
+                <a href="#ads">Ads</a>.)
               </li>
-              <li>Use your location, or ask for location permission.</li>
+              <li>
+                Show personalized or behaviorally targeted ads, or ads rated above G. The one
+                advertising SDK, Google AdMob, is described under <a href="#ads">Ads</a>.
+              </li>
+              <li>
+                Use the Android advertising ID. The app removes the advertising-ID permission, so
+                the ad SDK cannot read it. The ad SDK does use another device identifier, the app
+                set ID, which Google uses even for non-personalized ads for purposes such as
+                limiting how often an ad is shown, ad reporting, and fraud prevention; see
+                <a href="#ads">Ads</a>.
+              </li>
+              <li>
+                Ask for location permission, or use GPS or other precise location. On Android,
+                Google's ad SDK uses your IP address to estimate your general (approximate)
+                location; see <a href="#ads">Ads</a>.
+              </li>
               <li>Offer chat, voice, or matchmaking with strangers.</li>
-              <li>Sell, rent, or share your information with anyone for advertising.</li>
+              <li>Sell or rent your information to anyone.</li>
             </ul>
 
             <h2>Your player name and player ID</h2>
@@ -258,15 +275,58 @@
               use no network connection.
             </p>
 
-            <h2>Ads</h2>
+            <h2 id="ads">Ads</h2>
             <p>
-              Bonkey Cards Online does not show ads today, and it contains no advertising SDK. If
-              we add ads in a future update, they will follow rules we have set for this app: every
-              ad G-rated and suitable for children, no personalized or behavioral targeting, and no
-              ad-tech data collection about players. Some ads may promote our own games and
-              features. Before any ad appears, we will update this policy to say what is shown and
-              which company, if any, provides it.
+              Bonkey Cards Online is free to play and shows ads to pay for its relay server. The
+              offline Bonkey Cards app never shows ads and does not contain any advertising SDK.
             </p>
+            <ul>
+              <li>
+                <strong>Where ads appear.</strong> One banner at the bottom of the online game list
+                and of the "Host a table / Join a table" screen. Never in a lobby, and never during
+                a game.
+              </li>
+              <li>
+                <strong>Who provides them.</strong> On Android, banners come from Google AdMob, an
+                advertising service of Google LLC. If AdMob has no ad to show, the space stays
+                empty. On iPhone, iPad and the web the app shows no ads and contains no ad SDK.
+              </li>
+              <li>
+                <strong>How they are restricted.</strong> Every ad request asks for G-rated content
+                only, is tagged as directed to children (COPPA) and to users under the age of
+                consent, and asks for non-personalized ads only. Ads are not based on your
+                interests or your activity in other apps.
+              </li>
+              <li>
+                <strong>What the AdMob SDK collects.</strong> Once the app starts it to show an
+                ad, Google's Mobile Ads SDK collects and sends to Google:
+                <ul>
+                  <li>
+                    your device's IP address, which Google may use to estimate your approximate
+                    location (such as your city or region, not your precise position);
+                  </li>
+                  <li>app interactions, such as app launches, ad views and taps;</li>
+                  <li>diagnostics, such as crash logs and app and ad performance;</li>
+                  <li>
+                    a device identifier, the app set ID. It does not receive the Android
+                    advertising ID, because the app does not request that permission.
+                  </li>
+                </ul>
+                This data is shared with Google, which uses it for advertising, analytics and
+                fraud prevention. It is encrypted in transit.
+                Google's use of it is covered by
+                <a href="https://policies.google.com/privacy">Google's privacy policy</a> and
+                <a href="https://policies.google.com/technologies/partner-sites">How Google uses
+                information from sites or apps that use our services</a>. Bonkey Apps does not
+                receive this data about you.
+              </li>
+              <li>
+                <strong>Remove Ads and Bonkey Supporter.</strong> If you own Remove Ads or the
+                Bonkey Supporter unlock, the app shows no ads and never starts Google's ad SDK: it
+                requests no ads, and the SDK's app measurement stays off, so the SDK collects none
+                of the data above.
+              </li>
+            </ul>
 
             <h2>Purchases</h2>
             <p>
@@ -299,6 +359,8 @@
               Bonkey Cards Online does not ask for anyone's age, real name, or contact details,
               and online rooms can only be joined with an invite from the host. The only
               information another player sees is your display name and your moves in the game.
+              The ads on Android are requested as directed to children: G-rated and
+              non-personalized only.
               Parents who want a child to play only with people in the same room can use solo or
               Bluetooth play, which never connects to our relay. If you believe a child has sent
               us personal information, contact us and we will help.
@@ -306,10 +368,13 @@
 
             <h2>Data sharing</h2>
             <p>
-              We do not sell, rent, or share your information with third parties. The relay's
-              hosting provider, Cloudflare, processes connection data on our behalf as described
-              above. Your display name, player ID, and moves go to the other players in your game,
-              because that is how the game is played.
+              We do not sell or rent your information to anyone. On Android, the data described
+              under <a href="#ads">Ads</a> is shared with Google, a third party, which collects it
+              directly from your device through its ad SDK and uses it for advertising, analytics
+              and fraud prevention. The relay's hosting provider, Cloudflare, processes connection
+              data on our behalf as described above. Your display name, player ID, and moves go to
+              the other players in your game, because that is how the game is played. We share
+              nothing else with anyone.
             </p>
 
             <h2>Changes to this policy</h2>
